@@ -25,16 +25,16 @@ Welcome to the IFFI wiki!
 * IFFI: `https://raw.githubusercontent.com/iffizier/IFFI/master/host.txt`
 * 18+: `https://github.com/iffizier/IFFI/raw/master/18/host.txt`
 * ISP Annoyance: `https://github.com/iffizier/IFFI/raw/master/ISPAnnoyance/host.txt`
-8. Check "Apply redirected host"
+8. Check _Apply redirected host_
 9. Tap on the check icon on top right corner
 10. Tap _APPLY_
 11. Enjoy
 
 ## Windows
 1. Right click on Notepad/Notepad++ and Run as Administrator
-2. Click File>Open
+2. Click `File>Open`
 3. Change the file types to `All Types (*.*)`
-4. Open file from %WINDIR%\System32\driver\etc\host
+4. Open file from `%WINDIR%\System32\driver\etc\host`
 5. Copy and paste text from
 * IFFI: `https://raw.githubusercontent.com/iffizier/IFFI/master/host.txt`
 * 18+: `https://github.com/iffizier/IFFI/raw/master/18/host.txt`
